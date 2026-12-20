@@ -48,7 +48,7 @@ dev = [
     "pytest>=8",
     "pytest-qt>=4.4",
     "ruff~=0.17.0",
-    "mypy~=2.4.0",
+    "mypy>=2.4,<2.6",
     "build>=1.2",
 ]
 
